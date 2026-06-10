@@ -1,0 +1,4 @@
+PERSONAL EXPENSE REPORT
+
+(1, '20260610', 'food', 250.0, 'lunch')
+(2, '2026-06-10', 'travel', 100.0, 'bus')
